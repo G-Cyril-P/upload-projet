@@ -26,8 +26,7 @@ upload-projet/
 ## Déploiement sur votre espace
 
 1. **Copier** les fichiers `index.php` et `upload.php` à la racine de votre hébergement (via FTP ou panneau de contrôle).
-2. **Créer** le dossier `uploads/` sur le serveur et lui donner les droits **755**.
-3. Accéder à votre site via `http://votre-domaine.fr/index.php`.
+2. Accéder à votre site via `http://votre-domaine.fr/index.php`.
 
 > **Important** : votre hébergeur doit avoir PHP activé (PHP 7.4+ recommandé) et l'extension `fileinfo` activée (activée par défaut sur la plupart des hébergeurs).
 
